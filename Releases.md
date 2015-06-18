@@ -1,0 +1,1 @@
+- [0.3](https://github.com/krasserm/akka-analytics/issues?q=milestone%3A0.3+is%3Aclosed)
